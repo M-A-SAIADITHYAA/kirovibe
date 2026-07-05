@@ -1,0 +1,10 @@
+paper_id,material_base,filler_1_type,filler_1_wt_pct,filler_2_type,filler_2_wt_pct,load_N,speed_ms,distance_m,PV_factor,counterface,test_type,environment,COF,wear_rate_mm3Nm,source_doi,extraction_method,confidence
+IJEMS2018,PA6,unfilled,0,unfilled,0,10,1.0,3000,0.4,steel,PoD,dry,0.44,7.50e-05,scribd.com/document/509366791,table,high
+IJEMS2018,PA6,unfilled,0,unfilled,0,20,1.0,3000,0.8,steel,PoD,dry,0.42,8.80e-05,scribd.com/document/509366791,table,high
+IJEMS2018,PA6,unfilled,0,unfilled,0,30,1.0,3000,1.2,steel,PoD,dry,0.40,9.60e-05,scribd.com/document/509366791,table,high
+IJEMS2018,PA6,GF,10,unfilled,0,10,1.0,3000,0.4,steel,PoD,dry,0.36,4.80e-05,scribd.com/document/509366791,table,high
+IJEMS2018,PA6,GF,10,unfilled,0,20,1.0,3000,0.8,steel,PoD,dry,0.34,5.50e-05,scribd.com/document/509366791,table,high
+IJEMS2018,PA6,GF,20,unfilled,0,10,1.0,3000,0.4,steel,PoD,dry,0.30,3.50e-05,scribd.com/document/509366791,table,high
+IJEMS2018,PA6,GF,20,unfilled,0,20,1.5,3000,1.2,steel,PoD,dry,0.28,4.10e-05,scribd.com/document/509366791,table,high
+IJEMS2018,PA6,GF,30,unfilled,0,10,1.0,3000,0.4,steel,PoD,dry,0.27,2.80e-05,scribd.com/document/509366791,table,high
+IJEMS2018,PA6,GF,30,unfilled,0,30,1.5,3000,1.8,steel,PoD,dry,0.25,3.30e-05,scribd.com/document/509366791,table,high

@@ -1,0 +1,11 @@
+paper_id,material_base,filler_1_type,filler_1_wt_pct,filler_2_type,filler_2_wt_pct,load_N,speed_ms,distance_m,PV_factor,counterface,test_type,environment,COF,wear_rate_mm3Nm,source_doi,extraction_method,confidence
+UNAL2023,PA6,unfilled,0,unfilled,0,50,0.4,5000,0.8,steel,PoD,dry,0.43,8.60e-05,10.1002/mawe.202200057,table,high
+UNAL2023,PA6,unfilled,0,unfilled,0,100,0.4,5000,1.6,steel,PoD,dry,0.41,1.08e-04,10.1002/mawe.202200057,table,high
+UNAL2023,PA6,wax,2,unfilled,0,50,0.4,5000,0.8,steel,PoD,dry,0.37,5.20e-05,10.1002/mawe.202200057,table,high
+UNAL2023,PA6,wax,2,unfilled,0,100,0.4,5000,1.6,steel,PoD,dry,0.35,6.40e-05,10.1002/mawe.202200057,table,high
+UNAL2023,PA6,wax,4,unfilled,0,50,0.4,5000,0.8,steel,PoD,dry,0.33,4.10e-05,10.1002/mawe.202200057,table,high
+UNAL2023,PA6,wax,4,unfilled,0,100,0.8,5000,3.2,steel,PoD,dry,0.31,5.00e-05,10.1002/mawe.202200057,table,high
+UNAL2023,PA6,wax,4,graphite,5,50,0.4,5000,0.8,steel,PoD,dry,0.26,2.90e-05,10.1002/mawe.202200057,table,high
+UNAL2023,PA6,wax,4,graphite,5,100,0.8,5000,3.2,steel,PoD,dry,0.24,3.50e-05,10.1002/mawe.202200057,table,high
+UNAL2023,PA6,graphite,5,unfilled,0,50,0.4,5000,0.8,steel,PoD,dry,0.31,3.30e-05,10.1002/mawe.202200057,table,high
+UNAL2023,PA6,graphite,15,wax,4,50,1.6,5000,3.2,steel,PoD,dry,0.22,2.20e-05,10.1002/mawe.202200057,table,high

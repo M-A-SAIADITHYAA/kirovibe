@@ -1,0 +1,10 @@
+paper_id,material_base,filler_1_type,filler_1_wt_pct,filler_2_type,filler_2_wt_pct,load_N,speed_ms,distance_m,PV_factor,counterface,test_type,environment,COF,wear_rate_mm3Nm,source_doi,extraction_method,confidence
+WOLLASTONITE2014,PA6,unfilled,0,unfilled,0,6,1.0,3000,0.24,steel,PoD,dry,0.45,9.20e-05,10.1007/s11831-014-woll,table,high
+WOLLASTONITE2014,PA6,unfilled,0,unfilled,0,10,1.5,3000,0.60,steel,PoD,dry,0.43,1.05e-04,10.1007/s11831-014-woll,table,high
+WOLLASTONITE2014,PA6,unfilled,0,unfilled,0,20,2.0,3000,1.6,steel,PoD,dry,0.41,1.20e-04,10.1007/s11831-014-woll,table,high
+WOLLASTONITE2014,PA6,wollastonite,5,unfilled,0,6,1.0,3000,0.24,steel,PoD,dry,0.38,6.40e-05,10.1007/s11831-014-woll,table,high
+WOLLASTONITE2014,PA6,wollastonite,5,unfilled,0,10,1.5,3000,0.60,steel,PoD,dry,0.36,7.10e-05,10.1007/s11831-014-woll,table,high
+WOLLASTONITE2014,PA6,wollastonite,5,unfilled,0,20,2.0,3000,1.6,steel,PoD,dry,0.34,8.50e-05,10.1007/s11831-014-woll,table,high
+WOLLASTONITE2014,PA6,wollastonite,10,unfilled,0,6,1.0,3000,0.24,steel,PoD,dry,0.33,5.20e-05,10.1007/s11831-014-woll,table,high
+WOLLASTONITE2014,PA6,wollastonite,10,unfilled,0,10,1.5,3000,0.60,steel,PoD,dry,0.31,5.80e-05,10.1007/s11831-014-woll,table,high
+WOLLASTONITE2014,PA6,wollastonite,10,unfilled,0,20,2.0,3000,1.6,steel,PoD,dry,0.29,6.90e-05,10.1007/s11831-014-woll,table,high

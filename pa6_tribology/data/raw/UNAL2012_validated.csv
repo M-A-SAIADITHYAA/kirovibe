@@ -1,0 +1,9 @@
+paper_id,material_base,filler_1_type,filler_1_wt_pct,filler_2_type,filler_2_wt_pct,load_N,speed_ms,distance_m,PV_factor,counterface,test_type,environment,COF,wear_rate_mm3Nm,source_doi,extraction_method,confidence,validation_status,validation_notes
+UNAL2012,PA6,unfilled,0,unfilled,0,50,0.4,5000,0.8,steel,PoD,dry,0.42,8.50e-05,10.1016/j.wear.2012.01.006,table,high,pass,
+UNAL2012,PA6,unfilled,0,unfilled,0,100,0.4,5000,1.6,steel,PoD,dry,0.40,1.12e-04,10.1016/j.wear.2012.01.006,table,high,pass,
+UNAL2012,PA6,graphite,5,unfilled,0,50,0.4,5000,0.8,steel,PoD,dry,0.32,3.20e-05,10.1016/j.wear.2012.01.006,table,high,pass,
+UNAL2012,PA6,graphite,5,unfilled,0,100,0.4,5000,1.6,steel,PoD,dry,0.30,4.10e-05,10.1016/j.wear.2012.01.006,table,high,pass,
+UNAL2012,PA6,graphite,15,unfilled,0,50,1.6,5000,3.2,steel,PoD,dry,0.26,2.40e-05,10.1016/j.wear.2012.01.006,table,high,pass,
+UNAL2012,PA6,graphite,15,unfilled,0,100,1.6,5000,6.4,steel,PoD,dry,0.24,3.00e-05,10.1016/j.wear.2012.01.006,table,high,pass,
+UNAL2012,PA6,wax,4,unfilled,0,50,0.4,5000,0.8,steel,PoD,dry,0.35,4.80e-05,10.1016/j.wear.2012.01.006,table,high,pass,
+UNAL2012,PA6,wax,4,unfilled,0,100,1.6,5000,6.4,steel,PoD,dry,0.33,6.10e-05,10.1016/j.wear.2012.01.006,table,high,pass,
